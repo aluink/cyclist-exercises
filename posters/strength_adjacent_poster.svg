@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1220" viewBox="0 0 1080 1220" role="img" aria-labelledby="title desc">
+  <title id="title">Strength Adjacent To Core Visual Guide For Road Cyclists</title>
+  <desc id="desc">Visual companion for the Strength Adjacent To Core section of the cyclist stretching and core catalog. Includes split squat, Romanian deadlift, single-leg Romanian deadlift, and bent-over row.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; letter-spacing: 0; }
+      .page { fill: #f3f5f1; }
+      .sheet { fill: #fffefb; stroke: #d2d9d0; stroke-width: 3; }
+      .card { fill: #ffffff; stroke: #c9d3c8; stroke-width: 2; }
+      .ink { fill: #1f272b; }
+      .muted { fill: #5d686f; }
+      .red { fill: #d4553d; }
+      .blue { fill: #2f7194; }
+      .green { fill: #4f7d46; }
+      .gold { fill: #c69230; }
+      .body { fill: #1f272b; }
+      .limb { stroke: #1f272b; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .prop { stroke: #6e7b82; stroke-width: 7; stroke-linecap: round; fill: none; }
+      .cue { stroke: #d4553d; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .target { fill: #f3c766; opacity: .9; }
+      .weight { fill: #2f7194; }
+      .h1 { font-size: 52px; font-weight: 800; }
+      .h2 { font-size: 27px; font-weight: 800; }
+      .bodyText { font-size: 21px; }
+      .small { font-size: 17px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d4553d"/>
+    </marker>
+  </defs>
+
+  <rect class="page" width="1080" height="1220"/>
+  <rect class="sheet" x="48" y="42" width="984" height="1136" rx="30"/>
+  <text x="86" y="116" class="h1 ink">Strength Adjacent To Core Visual Guide</text>
+  <text x="88" y="158" class="bodyText muted">Matches the Strength Adjacent To Core section in the MD catalog.</text>
+
+  <g transform="translate(86 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">1</text>
+    <text x="84" y="48" class="h2 ink">Split Squat</text>
+    <text x="84" y="78" class="small muted">2-4 sets of 6-10 reps per side</text>
+    <rect x="58" y="266" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="192" cy="120" r="22" class="body"/>
+    <ellipse cx="218" cy="212" rx="54" ry="74" class="target"/>
+    <path d="M192 142 L216 216 L294 260" class="limb"/>
+    <path d="M216 216 L152 268 M152 268 L106 268" class="limb"/>
+    <path d="M190 164 L156 208 M196 164 L236 208" class="limb"/>
+    <path d="M216 216 C216 244 216 268 216 292" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: drop straight down.</text>
+    <text x="34" y="352" class="small muted">Front foot planted; torso tall.</text>
+  </g>
+
+  <g transform="translate(554 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="84" y="48" class="h2 ink">Romanian Deadlift</text>
+    <text x="84" y="78" class="small muted">2-4 sets of 6-10 reps</text>
+    <rect x="58" y="266" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="176" cy="124" r="22" class="body"/>
+    <ellipse cx="220" cy="220" rx="58" ry="70" class="target"/>
+    <path d="M176 146 L238 216 L266 266" class="limb"/>
+    <path d="M238 216 L146 268 M238 216 L334 268" class="limb"/>
+    <path d="M196 170 L156 226 M218 190 L270 234" class="limb"/>
+    <rect x="128" y="226" width="52" height="38" rx="7" class="weight"/>
+    <rect x="266" y="226" width="52" height="38" rx="7" class="weight"/>
+    <path d="M176 146 C216 136 252 150 282 190" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: hinge hips back.</text>
+    <text x="34" y="352" class="small muted">Back stays long; hamstrings load.</text>
+  </g>
+
+  <g transform="translate(86 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="green"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">3</text>
+    <text x="84" y="48" class="h2 ink">Single-Leg Romanian Deadlift</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 6-8 reps per side</text>
+    <rect x="58" y="266" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="184" cy="128" r="22" class="body"/>
+    <ellipse cx="216" cy="214" rx="58" ry="62" class="target"/>
+    <path d="M184 150 L244 210 L246 268" class="limb"/>
+    <path d="M244 210 L340 154" class="limb"/>
+    <path d="M244 210 L156 268 M194 170 L152 228" class="limb"/>
+    <rect x="124" y="226" width="46" height="42" rx="7" class="weight"/>
+    <path d="M244 210 C278 184 308 164 340 154" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: hinge on one leg.</text>
+    <text x="34" y="352" class="small muted">Hips stay square; back leg reaches long.</text>
+  </g>
+
+  <g transform="translate(554 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="gold"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">4</text>
+    <text x="84" y="48" class="h2 ink">Bent-Over Row</text>
+    <text x="84" y="78" class="small muted">2-4 sets of 8-12 reps</text>
+    <rect x="58" y="266" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="176" cy="126" r="22" class="body"/>
+    <ellipse cx="226" cy="206" rx="70" ry="54" class="target"/>
+    <path d="M176 148 L246 206 L286 266" class="limb"/>
+    <path d="M246 206 L156 268 M246 206 L334 268" class="limb"/>
+    <path d="M206 178 L152 232 M226 190 L294 232" class="limb"/>
+    <rect x="126" y="230" width="46" height="38" rx="7" class="weight"/>
+    <rect x="286" y="230" width="46" height="38" rx="7" class="weight"/>
+    <path d="M150 232 C164 200 186 178 220 166" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: hinge, then pull elbows back.</text>
+    <text x="34" y="352" class="small muted">Upper back works; neck stays neutral.</text>
+  </g>
+
+  <text x="88" y="1135" class="bodyText muted">Use this SVG as the visual companion to the MD instructions. It mirrors the exercise names and order.</text>
+</svg>

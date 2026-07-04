@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="3340" viewBox="0 0 1080 3340" role="img" aria-labelledby="title desc">
+  <title id="title">Core And Trunk Strength Visual Guide For Road Cyclists</title>
+  <desc id="desc">Visual companion for the Core And Trunk Strength section of the cyclist stretching and core catalog. Includes all thirteen core exercises in the same order as the Markdown file.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; letter-spacing: 0; }
+      .page { fill: #f6f3ef; }
+      .sheet { fill: #fffdf8; stroke: #d8d0c2; stroke-width: 3; }
+      .card { fill: #ffffff; stroke: #d0c8bd; stroke-width: 2; }
+      .ink { fill: #1e2529; }
+      .muted { fill: #5c6268; }
+      .red { fill: #ca4f3f; }
+      .blue { fill: #2f6d8e; }
+      .green { fill: #557a42; }
+      .gold { fill: #c28a2c; }
+      .body { fill: #1e2529; }
+      .limb { stroke: #1e2529; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .prop { stroke: #6e7b82; stroke-width: 7; stroke-linecap: round; fill: none; }
+      .cue { stroke: #ca4f3f; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .band { stroke: #2f6d8e; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .target { fill: #f3c766; opacity: .9; }
+      .weight { fill: #2f6d8e; }
+      .h1 { font-size: 54px; font-weight: 800; }
+      .h2 { font-size: 27px; font-weight: 800; }
+      .bodyText { font-size: 21px; }
+      .small { font-size: 17px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ca4f3f"/>
+    </marker>
+  </defs>
+
+  <rect class="page" width="1080" height="3340"/>
+  <rect class="sheet" x="48" y="42" width="984" height="3256" rx="30"/>
+  <text x="86" y="116" class="h1 ink">Core And Trunk Strength Visual Guide</text>
+  <text x="88" y="158" class="bodyText muted">Matches the Core And Trunk Strength section in the MD catalog. Use 2-3 times per week.</text>
+
+  <g transform="translate(86 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">1</text>
+    <text x="84" y="48" class="h2 ink">Dead Bug</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 6-10 reps per side</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="198" cy="178" r="22" class="body"/>
+    <ellipse cx="198" cy="218" rx="42" ry="58" class="target"/>
+    <path d="M198 200 L198 244 M198 212 L142 166 M198 212 L262 166 M198 244 L142 288 M198 244 L276 282" class="limb"/>
+    <path d="M140 166 C104 198 102 242 138 286" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: opposite arm and leg extend.</text>
+    <text x="34" y="352" class="small muted">Ribs down; low back does not lift.</text>
+  </g>
+
+  <g transform="translate(554 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="84" y="48" class="h2 ink">Front Plank</text>
+    <text x="84" y="78" class="small muted">2-4 sets of 20-60 sec</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="98" cy="198" r="22" class="body"/>
+    <ellipse cx="208" cy="208" rx="86" ry="36" class="target"/>
+    <path d="M120 204 L256 224 L348 246" class="limb"/>
+    <path d="M156 210 L118 258 M256 224 L288 258" class="limb"/>
+    <path d="M128 168 L332 204" class="cue"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: straight line from head to heels.</text>
+    <text x="34" y="352" class="small muted">Glutes lightly squeezed; breathe behind brace.</text>
+  </g>
+
+  <g transform="translate(86 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="green"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">3</text>
+    <text x="84" y="48" class="h2 ink">Side Plank</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 20-45 sec per side</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="104" cy="198" r="22" class="body"/>
+    <ellipse cx="228" cy="218" rx="82" ry="34" class="target"/>
+    <path d="M126 204 L244 224 L348 246" class="limb"/>
+    <path d="M164 212 L120 258 M244 224 L286 258" class="limb"/>
+    <path d="M228 222 L228 162" class="limb"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: ribs, hips, feet stacked.</text>
+    <text x="34" y="352" class="small muted">Top hip slightly forward.</text>
+  </g>
+
+  <g transform="translate(554 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="gold"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">4</text>
+    <text x="84" y="48" class="h2 ink">Bird Dog</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 6-10 reps per side</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="146" cy="170" r="22" class="body"/>
+    <ellipse cx="214" cy="210" rx="70" ry="38" class="target"/>
+    <path d="M168 178 L238 214 L336 166" class="limb"/>
+    <path d="M238 214 L330 246 M168 190 L104 246" class="limb"/>
+    <path d="M238 214 L172 258" class="limb"/>
+    <path d="M332 166 C356 144 380 144 400 166" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: opposite arm and leg reach.</text>
+    <text x="34" y="352" class="small muted">Keep hips square to the floor.</text>
+  </g>
+
+  <g transform="translate(86 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">5</text>
+    <text x="84" y="48" class="h2 ink">Pallof Press</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 8-12 reps per side</text>
+    <path d="M372 106 L372 284" class="prop"/>
+    <circle cx="194" cy="132" r="22" class="body"/>
+    <ellipse cx="194" cy="198" rx="48" ry="70" class="target"/>
+    <path d="M194 154 L194 230 M194 176 L278 176 M194 230 L154 292 M194 230 L234 292" class="limb"/>
+    <path d="M278 176 L372 150" class="band"/>
+    <path d="M226 176 L306 176" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: press straight out.</text>
+    <text x="34" y="352" class="small muted">Band tries to twist you; torso resists.</text>
+  </g>
+
+  <g transform="translate(554 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">6</text>
+    <text x="84" y="48" class="h2 ink">Glute Bridge</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 10-15 reps</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="116" cy="210" r="22" class="body"/>
+    <ellipse cx="202" cy="196" rx="70" ry="38" class="target"/>
+    <path d="M138 216 L218 172 L318 222" class="limb"/>
+    <path d="M318 222 L366 222 M138 238 L86 258" class="limb"/>
+    <path d="M218 172 C214 138 232 116 270 108" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: hips lift from glutes.</text>
+    <text x="34" y="352" class="small muted">Pause at top without arching low back.</text>
+  </g>
+
+  <g transform="translate(86 1474)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="green"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">7</text>
+    <text x="84" y="48" class="h2 ink">Glute Bridge March</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 8-12 reps per side</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="112" cy="210" r="22" class="body"/>
+    <ellipse cx="200" cy="196" rx="70" ry="38" class="target"/>
+    <path d="M134 216 L214 172 L318 222" class="limb"/>
+    <path d="M318 222 L366 222 M134 238 L86 258 M214 172 L258 134" class="limb"/>
+    <path d="M258 134 C290 150 306 180 296 214" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: hold bridge and lift one foot.</text>
+    <text x="34" y="352" class="small muted">Pelvis stays level.</text>
+  </g>
+
+  <g transform="translate(554 1474)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="gold"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">8</text>
+    <text x="84" y="48" class="h2 ink">Hollow Hold</text>
+    <text x="84" y="78" class="small muted">2-4 sets of 10-30 sec</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="116" cy="212" r="22" class="body"/>
+    <ellipse cx="206" cy="214" rx="86" ry="34" class="target"/>
+    <path d="M138 216 L238 212 L344 184" class="limb"/>
+    <path d="M174 210 L126 164 M174 210 L108 180" class="limb"/>
+    <path d="M108 180 C158 250 284 254 350 184" class="cue"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: shallow banana shape.</text>
+    <text x="34" y="352" class="small muted">Low back gently pressed toward floor.</text>
+  </g>
+
+  <g transform="translate(86 1897)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">9</text>
+    <text x="84" y="48" class="h2 ink">Suitcase Carry</text>
+    <text x="84" y="78" class="small muted">2-4 carries of 20-40 m per side</text>
+    <circle cx="206" cy="116" r="22" class="body"/>
+    <ellipse cx="206" cy="190" rx="44" ry="74" class="target"/>
+    <path d="M206 138 L206 222 M206 162 L162 202 M206 162 L250 202 M206 222 L170 292 M206 222 L244 292" class="limb"/>
+    <rect x="132" y="218" width="46" height="66" rx="7" class="weight"/>
+    <path d="M306 188 L358 188" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: weight on one side.</text>
+    <text x="34" y="352" class="small muted">Walk tall; do not lean.</text>
+  </g>
+
+  <g transform="translate(554 1897)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">10</text>
+    <text x="84" y="48" class="h2 ink">Farmer Carry</text>
+    <text x="84" y="78" class="small muted">2-4 carries of 20-60 m</text>
+    <circle cx="206" cy="116" r="22" class="body"/>
+    <ellipse cx="206" cy="190" rx="44" ry="74" class="target"/>
+    <path d="M206 138 L206 222 M206 162 L162 202 M206 162 L250 202 M206 222 L170 292 M206 222 L244 292" class="limb"/>
+    <rect x="130" y="218" width="44" height="66" rx="7" class="weight"/>
+    <rect x="238" y="218" width="44" height="66" rx="7" class="weight"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: equal loads in both hands.</text>
+    <text x="34" y="352" class="small muted">Quiet steps; shoulders down.</text>
+  </g>
+
+  <g transform="translate(86 2320)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="green"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">11</text>
+    <text x="84" y="48" class="h2 ink">Copenhagen Side Plank</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 10-25 sec per side</text>
+    <rect x="260" y="158" width="118" height="26" rx="8" fill="#d7dedf"/>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="102" cy="206" r="22" class="body"/>
+    <ellipse cx="218" cy="214" rx="74" ry="34" class="target"/>
+    <path d="M124 212 L238 224 L330 170" class="limb"/>
+    <path d="M164 216 L120 258 M238 224 L286 258" class="limb"/>
+    <path d="M238 224 L332 224" class="limb"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: top leg supported on bench.</text>
+    <text x="34" y="352" class="small muted">Start with top knee supported.</text>
+  </g>
+
+  <g transform="translate(554 2320)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="gold"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">12</text>
+    <text x="84" y="48" class="h2 ink">Reverse Plank</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 15-40 sec</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="116" cy="188" r="22" class="body"/>
+    <ellipse cx="218" cy="202" rx="90" ry="34" class="target"/>
+    <path d="M138 194 L250 214 L350 240" class="limb"/>
+    <path d="M176 204 L136 258 M250 214 L284 258" class="limb"/>
+    <path d="M188 182 C222 148 270 148 306 182" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="322" class="bodyText ink">Visual cue: chest open, hips lifted.</text>
+    <text x="34" y="352" class="small muted">Press through hands and heels.</text>
+  </g>
+
+  <g transform="translate(86 2743)">
+    <rect class="card" width="908" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">13</text>
+    <text x="84" y="48" class="h2 ink">Mountain Climber, Slow</text>
+    <text x="84" y="78" class="small muted">2-3 sets of 6-12 reps per side</text>
+    <rect x="58" y="258" width="470" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="118" cy="184" r="22" class="body"/>
+    <ellipse cx="260" cy="212" rx="90" ry="36" class="target"/>
+    <path d="M140 190 L282 218 L430 244" class="limb"/>
+    <path d="M178 196 L126 258 M282 218 L216 258 M282 218 L352 172" class="limb"/>
+    <path d="M352 172 C308 170 272 188 246 220" class="cue" marker-end="url(#arrow)"/>
+    <text x="560" y="155" class="bodyText ink">Visual cue: plank position, one knee drives slowly forward.</text>
+    <text x="560" y="190" class="small muted">Hips stay level while the leg moves.</text>
+    <text x="560" y="225" class="small muted">This is control work, not a speed drill.</text>
+  </g>
+
+  <text x="88" y="3255" class="bodyText muted">Use this SVG as the visual companion to the MD instructions. It mirrors the exercise names and order.</text>
+</svg>

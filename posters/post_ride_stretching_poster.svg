@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="2320" viewBox="0 0 1080 2320" role="img" aria-labelledby="title desc">
+  <title id="title">Static Stretching Visual Guide For Road Cyclists</title>
+  <desc id="desc">Visual companion for the Static Stretches section of the cyclist stretching and core catalog. Includes all nine static stretch exercises in the same order as the Markdown file.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; letter-spacing: 0; }
+      .page { fill: #f4f7f6; }
+      .sheet { fill: #fffefb; stroke: #d2d9d6; stroke-width: 3; }
+      .card { fill: #ffffff; stroke: #c8d4d1; stroke-width: 2; }
+      .ink { fill: #202528; }
+      .muted { fill: #5c686d; }
+      .red { fill: #cf513d; }
+      .teal { fill: #277b74; }
+      .violet { fill: #6e5f96; }
+      .ochre { fill: #bd8b34; }
+      .body { fill: #202528; }
+      .limb { stroke: #202528; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .prop { stroke: #6e7b82; stroke-width: 7; stroke-linecap: round; fill: none; }
+      .cue { stroke: #cf513d; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .target { fill: #f3c766; opacity: .9; }
+      .h1 { font-size: 56px; font-weight: 800; }
+      .h2 { font-size: 27px; font-weight: 800; }
+      .bodyText { font-size: 21px; }
+      .small { font-size: 17px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#cf513d"/>
+    </marker>
+  </defs>
+
+  <rect class="page" width="1080" height="2320"/>
+  <rect class="sheet" x="48" y="42" width="984" height="2236" rx="30"/>
+  <text x="86" y="116" class="h1 ink">Static Stretching Visual Guide</text>
+  <text x="88" y="158" class="bodyText muted">Matches the Static Stretches section in the MD catalog. Use after rides.</text>
+
+  <g transform="translate(86 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">1</text>
+    <text x="84" y="48" class="h2 ink">Couch Stretch</text>
+    <text x="84" y="78" class="small muted">45-90 sec per side</text>
+    <path d="M82 118 L82 286" class="prop"/>
+    <rect x="64" y="242" width="310" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="162" cy="142" r="22" class="body"/>
+    <path d="M162 164 L194 220 L246 232" class="limb"/>
+    <path d="M194 220 L144 254 M144 254 L98 214" class="limb"/>
+    <path d="M246 232 L322 258" class="limb"/>
+    <ellipse cx="145" cy="220" rx="42" ry="58" class="target"/>
+    <path d="M164 168 C158 126 174 98 210 80" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: rear shin up, glute squeezed.</text>
+    <text x="34" y="346" class="small muted">Front of hip and quad should feel the stretch.</text>
+  </g>
+
+  <g transform="translate(554 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="teal"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="84" y="48" class="h2 ink">Half-Kneeling Hip Flexor Stretch</text>
+    <text x="84" y="78" class="small muted">45-60 sec per side</text>
+    <rect x="60" y="250" width="320" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="182" cy="132" r="22" class="body"/>
+    <path d="M182 154 L202 218 L278 238" class="limb"/>
+    <path d="M202 218 L150 256 M150 256 L98 256" class="limb"/>
+    <path d="M182 160 L154 105" class="limb"/>
+    <ellipse cx="158" cy="218" rx="45" ry="60" class="target"/>
+    <path d="M202 218 C226 204 242 184 250 152" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: tuck pelvis, shift gently forward.</text>
+    <text x="34" y="346" class="small muted">Rear-side arm can reach overhead.</text>
+  </g>
+
+  <g transform="translate(86 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="violet"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">3</text>
+    <text x="84" y="48" class="h2 ink">Figure-Four Glute Stretch</text>
+    <text x="84" y="78" class="small muted">45-90 sec per side</text>
+    <rect x="58" y="254" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="112" cy="188" r="22" class="body"/>
+    <path d="M134 196 L202 220 L286 220" class="limb"/>
+    <path d="M202 220 L238 168 M238 168 L300 198" class="limb"/>
+    <path d="M134 220 L92 250" class="limb"/>
+    <ellipse cx="226" cy="188" rx="52" ry="44" class="target"/>
+    <path d="M238 168 C214 124 176 110 140 132" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: ankle crosses opposite thigh.</text>
+    <text x="34" y="346" class="small muted">Pull uncrossed leg toward chest.</text>
+  </g>
+
+  <g transform="translate(554 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="ochre"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">4</text>
+    <text x="84" y="48" class="h2 ink">Supine Hamstring Stretch</text>
+    <text x="84" y="78" class="small muted">45-60 sec per side</text>
+    <rect x="58" y="258" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="114" cy="202" r="22" class="body"/>
+    <path d="M136 208 L214 232 L322 232" class="limb"/>
+    <path d="M214 232 L238 120" class="limb"/>
+    <path d="M238 120 L260 86" class="prop"/>
+    <ellipse cx="232" cy="172" rx="38" ry="74" class="target"/>
+    <path d="M238 120 C254 154 256 190 242 226" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: raise one leg with strap.</text>
+    <text x="34" y="346" class="small muted">Knee can stay softly bent.</text>
+  </g>
+
+  <g transform="translate(86 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">5</text>
+    <text x="84" y="48" class="h2 ink">Calf Wall Stretch</text>
+    <text x="84" y="78" class="small muted">30-60 sec each knee angle</text>
+    <path d="M346 96 L346 286" class="prop"/>
+    <circle cx="154" cy="122" r="22" class="body"/>
+    <path d="M154 144 L198 214 L284 260" class="limb"/>
+    <path d="M198 214 L120 278 M120 278 L84 278 M284 260 L336 260" class="limb"/>
+    <path d="M180 160 L342 122" class="limb"/>
+    <ellipse cx="126" cy="272" rx="48" ry="24" class="target"/>
+    <path d="M220 214 C262 202 302 178 338 140" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: heel down, hands on wall.</text>
+    <text x="34" y="346" class="small muted">Straight knee then slightly bent knee.</text>
+  </g>
+
+  <g transform="translate(554 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="teal"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">6</text>
+    <text x="84" y="48" class="h2 ink">Adductor Rockback</text>
+    <text x="84" y="78" class="small muted">8-12 slow reps or 45 sec</text>
+    <rect x="58" y="260" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="160" cy="170" r="22" class="body"/>
+    <path d="M182 178 L232 218 L324 250" class="limb"/>
+    <path d="M232 218 L176 258 M182 188 L128 238" class="limb"/>
+    <path d="M190 212 C152 214 118 234 96 268" class="cue" marker-end="url(#arrow)"/>
+    <ellipse cx="282" cy="238" rx="70" ry="30" class="target"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: one leg out, hips rock back.</text>
+    <text x="34" y="346" class="small muted">Inner thigh gets the stretch.</text>
+  </g>
+
+  <g transform="translate(86 1474)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="violet"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">7</text>
+    <text x="84" y="48" class="h2 ink">Child's Pose With Side Reach</text>
+    <text x="84" y="78" class="small muted">30-60 sec per side</text>
+    <rect x="58" y="260" width="324" height="14" rx="7" fill="#d7dedf"/>
+    <circle cx="128" cy="200" r="22" class="body"/>
+    <path d="M150 204 L226 230 L342 178" class="limb"/>
+    <path d="M226 230 L166 258 M226 230 L270 258" class="limb"/>
+    <path d="M306 180 C342 142 382 142 408 178" class="cue" marker-end="url(#arrow)"/>
+    <ellipse cx="252" cy="206" rx="50" ry="42" class="target"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: hips back, hands walk to side.</text>
+    <text x="34" y="346" class="small muted">Breathe into the opposite ribs.</text>
+  </g>
+
+  <g transform="translate(554 1474)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="ochre"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">8</text>
+    <text x="84" y="48" class="h2 ink">Doorway Pec Stretch</text>
+    <text x="84" y="78" class="small muted">45-60 sec per side</text>
+    <path d="M310 88 L310 286" class="prop"/>
+    <circle cx="176" cy="132" r="22" class="body"/>
+    <path d="M176 154 L188 224 L226 282 M188 224 L136 282" class="limb"/>
+    <path d="M182 170 L310 132" class="limb"/>
+    <ellipse cx="214" cy="164" rx="55" ry="40" class="target"/>
+    <path d="M188 224 C216 206 236 180 248 148" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: forearm on doorway.</text>
+    <text x="34" y="346" class="small muted">Step through without arching low back.</text>
+  </g>
+
+  <g transform="translate(86 1897)">
+    <rect class="card" width="908" height="295" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">9</text>
+    <text x="84" y="48" class="h2 ink">Upper Trap And Levator Stretch</text>
+    <text x="84" y="78" class="small muted">20-40 sec per side</text>
+    <circle cx="196" cy="154" r="42" class="body"/>
+    <path d="M196 196 L196 248" class="limb"/>
+    <path d="M154 222 L238 222" class="limb"/>
+    <path d="M198 116 C152 118 128 142 124 182" class="cue" marker-end="url(#arrow)"/>
+    <path d="M290 124 C326 144 338 180 320 216" class="cue" marker-end="url(#arrow)"/>
+    <ellipse cx="164" cy="184" rx="38" ry="60" class="target"/>
+    <text x="390" y="140" class="bodyText ink">Visual cue: mild neck tilt or nose toward armpit.</text>
+    <text x="390" y="174" class="small muted">Keep shoulders low and stretch gently.</text>
+    <text x="390" y="208" class="small muted">This is for tension, not a hard pull.</text>
+  </g>
+
+  <text x="88" y="2245" class="bodyText muted">Use this SVG as the visual companion to the MD instructions. It mirrors the exercise names and order.</text>
+</svg>

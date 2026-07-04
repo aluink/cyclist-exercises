@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1640" viewBox="0 0 1080 1640" role="img" aria-labelledby="title desc">
+  <title id="title">Dynamic Mobility Visual Guide For Road Cyclists</title>
+  <desc id="desc">Visual companion for the Dynamic Mobility section of the cyclist stretching and core catalog. Includes cat-cow, world's greatest stretch, leg swings, thoracic open book, walking knee hug, and ankle rocks.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; letter-spacing: 0; }
+      .page { fill: #f7f4ee; }
+      .sheet { fill: #fffdf8; stroke: #d8d0c2; stroke-width: 3; }
+      .card { fill: #ffffff; stroke: #cdd4d6; stroke-width: 2; }
+      .ink { fill: #1f272b; }
+      .muted { fill: #5d686f; }
+      .red { fill: #d4553d; }
+      .blue { fill: #2f7194; }
+      .green { fill: #4f7d46; }
+      .gold { fill: #c69230; }
+      .body { fill: #1f272b; }
+      .limb { stroke: #1f272b; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .joint { fill: #1f272b; }
+      .cue { stroke: #d4553d; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .prop { stroke: #6e7b82; stroke-width: 7; stroke-linecap: round; fill: none; }
+      .target { fill: #f3c766; opacity: .9; }
+      .h1 { font-size: 56px; font-weight: 800; }
+      .h2 { font-size: 28px; font-weight: 800; }
+      .bodyText { font-size: 21px; }
+      .small { font-size: 17px; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d4553d"/>
+    </marker>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f7194"/>
+    </marker>
+  </defs>
+
+  <rect class="page" width="1080" height="1640"/>
+  <rect class="sheet" x="48" y="42" width="984" height="1556" rx="30"/>
+  <text x="86" y="116" class="h1 ink">Dynamic Mobility Visual Guide</text>
+  <text x="88" y="158" class="bodyText muted">Matches the Dynamic Mobility section in the MD catalog. Use before hard rides.</text>
+
+  <g transform="translate(86 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">1</text>
+    <text x="84" y="48" class="h2 ink">Cat-Cow</text>
+    <text x="84" y="78" class="small muted">6-10 slow reps</text>
+    <rect x="78" y="245" width="280" height="12" rx="6" fill="#d7dedf"/>
+    <circle cx="150" cy="180" r="22" class="body"/>
+    <path d="M174 184 C220 128 286 132 326 184" class="limb"/>
+    <path d="M205 178 L190 245 M270 175 L284 245 M327 187 L355 238" class="limb"/>
+    <path d="M176 232 C220 285 292 288 338 232" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: round, then gently extend.</text>
+    <text x="34" y="346" class="small muted">Hands and knees stay planted while the spine moves.</text>
+  </g>
+
+  <g transform="translate(554 205)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="84" y="48" class="h2 ink">World's Greatest Stretch</text>
+    <text x="84" y="78" class="small muted">3-5 reps per side</text>
+    <rect x="62" y="252" width="318" height="12" rx="6" fill="#d7dedf"/>
+    <circle cx="188" cy="145" r="22" class="body"/>
+    <path d="M188 168 L156 220 L238 222" class="limb"/>
+    <path d="M156 220 L92 254 M238 222 L330 252" class="limb"/>
+    <path d="M182 178 L258 128" class="limb"/>
+    <path d="M240 130 C282 92 326 95 356 132" class="cue" marker-end="url(#arrow)"/>
+    <ellipse cx="146" cy="225" rx="44" ry="30" class="target"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: long lunge plus chest rotation.</text>
+    <text x="34" y="346" class="small muted">Then shift hips back to lightly tension hamstrings.</text>
+  </g>
+
+  <g transform="translate(86 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="green"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">3</text>
+    <text x="84" y="48" class="h2 ink">Leg Swings</text>
+    <text x="84" y="78" class="small muted">10-15 each direction per leg</text>
+    <path d="M96 102 L96 282" class="prop"/>
+    <circle cx="206" cy="132" r="22" class="body"/>
+    <path d="M206 154 L206 232 M206 176 L146 176 M206 232 L176 292" class="limb"/>
+    <path d="M206 232 L286 278" class="limb"/>
+    <path d="M288 278 C358 230 360 158 296 112" class="cue" marker-end="url(#arrow)"/>
+    <path d="M168 292 C105 246 105 164 168 112" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: one leg swings; torso is still.</text>
+    <text x="34" y="346" class="small muted">Use a wall, bike, or post for balance.</text>
+  </g>
+
+  <g transform="translate(554 628)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="gold"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">4</text>
+    <text x="84" y="48" class="h2 ink">Thoracic Open Book</text>
+    <text x="84" y="78" class="small muted">5-8 reps per side</text>
+    <rect x="58" y="250" width="324" height="12" rx="6" fill="#d7dedf"/>
+    <circle cx="128" cy="188" r="22" class="body"/>
+    <path d="M150 194 L226 222 L318 206" class="limb"/>
+    <path d="M150 194 L228 222 L310 166" class="limb"/>
+    <path d="M148 222 L222 254 M148 244 L222 276" class="limb"/>
+    <path d="M292 164 C330 120 372 125 394 166" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: top arm opens like a book.</text>
+    <text x="34" y="346" class="small muted">Knees stay stacked so rotation comes from upper back.</text>
+  </g>
+
+  <g transform="translate(86 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="red"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">5</text>
+    <text x="84" y="48" class="h2 ink">Walking Knee Hug</text>
+    <text x="84" y="78" class="small muted">8-12 reps per side</text>
+    <circle cx="208" cy="124" r="22" class="body"/>
+    <path d="M208 146 L208 218 M208 168 L170 202 M208 168 L246 202" class="limb"/>
+    <path d="M208 218 L154 266 M208 218 L244 292" class="limb"/>
+    <path d="M154 266 L150 206" class="limb"/>
+    <ellipse cx="154" cy="226" rx="35" ry="55" class="target"/>
+    <path d="M150 206 C120 170 128 132 170 108" class="cue" marker-end="url(#arrow)"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: pull knee toward chest.</text>
+    <text x="34" y="346" class="small muted">Stand tall. Avoid leaning back.</text>
+  </g>
+
+  <g transform="translate(554 1051)">
+    <rect class="card" width="440" height="395" rx="20"/>
+    <circle cx="44" cy="44" r="26" class="blue"/><text x="36" y="54" font-size="28" font-weight="800" fill="#fff">6</text>
+    <text x="84" y="48" class="h2 ink">Ankle Rocks</text>
+    <text x="84" y="78" class="small muted">10-15 reps per side</text>
+    <path d="M350 110 L350 285" class="prop"/>
+    <circle cx="178" cy="126" r="22" class="body"/>
+    <path d="M178 148 L218 218 M218 218 L292 278 M218 218 L130 278" class="limb"/>
+    <path d="M130 278 L96 278 M292 278 L334 278" class="limb"/>
+    <path d="M246 218 C292 206 326 188 346 154" class="cue" marker-end="url(#arrow)"/>
+    <ellipse cx="292" cy="276" rx="45" ry="20" class="target"/>
+    <text x="34" y="315" class="bodyText ink">Visual cue: front knee glides toward wall.</text>
+    <text x="34" y="346" class="small muted">Front heel stays down.</text>
+  </g>
+
+  <text x="88" y="1530" class="bodyText muted">Use this SVG as the visual companion to the MD instructions. It intentionally mirrors the exercise names and order.</text>
+</svg>
